@@ -26,7 +26,7 @@ jobs:
       with:
         gradle-version: '8.9'
 
-    - name: Auto-Fix Resources & Organize Project
+    - name: Auto-Fix Resources & Source Code
       run: |
         echo "=== Locating Android Project ==="
         APP_PATH=$(find . -maxdepth 3 -type d -name "app" | head -n 1)
@@ -91,11 +91,56 @@ jobs:
 
         cp app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml
 
-        # 2. Fix PDFBox package imports if any exist
-        find app/src/main/java -name "*.kt" -exec sed -i 's/com\.tom_roush/com.tomroush/g' {} +
-        find app/src/main/java -name "*.kt" -exec sed -i 's/mergeDocuments(true)/mergeDocuments(com.tomroush.pdfbox.io.MemoryUsageSetting.setupMainMemoryOnly())/g' {} +
+        # 2. Fix ToolsScreen border import
+        TOOLS_SCREEN=$(find app/src/main/java -name "ToolsScreen.kt" | head -n 1)
+        if [ -n "$TOOLS_SCREEN" ]; then
+          sed -i '/import androidx.compose.foundation.background/a import androidx.compose.foundation.border' "$TOOLS_SCREEN"
+        fi
 
-        # 3. Setup settings.gradle
+        # 3. Fix OcrEngine implementation (remove tasks.await dependency)
+        OCR_ENGINE=$(find app/src/main/java -name "OcrEngine.kt" | head -n 1)
+        if [ -n "$OCR_ENGINE" ]; then
+          cat << 'EOF' > "$OCR_ENGINE"
+        package com.pdfmakerpro.app.core.scanner
+
+        import android.graphics.Bitmap
+        import com.google.mlkit.vision.common.InputImage
+        import com.google.mlkit.vision.text.TextRecognition
+        import com.google.mlkit.vision.text.devanagari.DevanagariTextRecognizerOptions
+        import com.google.mlkit.vision.text.latin.TextRecognizerOptions
+        import kotlinx.coroutines.Dispatchers
+        import kotlinx.coroutines.suspendCancellableCoroutine
+        import kotlinx.coroutines.withContext
+        import kotlin.coroutines.resume
+        import kotlin.coroutines.resumeWithException
+
+        class OcrEngine {
+            private val devanagariRecognizer by lazy {
+                TextRecognition.getClient(DevanagariTextRecognizerOptions.Builder().build())
+            }
+            private val latinRecognizer by lazy {
+                TextRecognition.getClient(TextRecognizerOptions.DEFAULT_OPTIONS)
+            }
+            suspend fun recognizeText(bitmap: Bitmap, isDevanagari: Boolean = true): Result<String> = withContext(Dispatchers.IO) {
+                runCatching {
+                    val image = InputImage.fromBitmap(bitmap, 0)
+                    val recognizer = if (isDevanagari) devanagariRecognizer else latinRecognizer
+                    suspendCancellableCoroutine { cont ->
+                        recognizer.process(image)
+                            .addOnSuccessListener { visionText ->
+                                if (cont.isActive) cont.resume(visionText.text)
+                            }
+                            .addOnFailureListener { ex ->
+                                if (cont.isActive) cont.resumeWithException(ex)
+                            }
+                    }
+                }
+            }
+        }
+        EOF
+        fi
+
+        # 4. Ensure settings.gradle is properly configured
         cat << 'EOF' > settings.gradle
         pluginManagement {
             repositories {
