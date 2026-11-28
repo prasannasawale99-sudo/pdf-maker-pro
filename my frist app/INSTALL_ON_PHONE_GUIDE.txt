@@ -1,0 +1,54 @@
+=============================================================
+  PDF Maker Pro - Mobile Phone Install Guide (मोबाईल इन्स्टॉल गाइड)
+=============================================================
+
+[ENGLISH]
+STEP 1: SEND ZIP TO YOUR PHONE
+- Send 'PDF_Maker_Pro_Mobile_App.zip' to your phone via WhatsApp (message yourself) or Gmail or Google Drive or USB cable.
+
+STEP 2: EXTRACT ZIP ON PHONE
+- On your phone, open your 'Files' (or 'My Files' / 'Downloads') app.
+- Tap on 'PDF_Maker_Pro_Mobile_App.zip'.
+- Tap 'Extract' (or 'Extract all').
+
+STEP 3: OPEN & INSTALL APP
+- Open the extracted folder and tap 'PDF_Maker_Pro_Mobile_App.html'.
+- Choose 'Chrome' (or your web browser) to open it.
+- In Chrome, tap the 3 dots (⋮) in the top-right corner.
+- Tap 'Install app' or 'Add to Home screen'.
+- DONE! The PDF Maker Pro app is now installed on your home screen and works 100% offline!
+
+-------------------------------------------------------------
+
+[मराठी - सोप्या स्टेप्स]
+पायरी १: ZIP फाईल मोबाईलवर पाठवा
+- 'PDF_Maker_Pro_Mobile_App.zip' फाईल WhatsApp किंवा Gmail वरून तुमच्या फोनवर पाठवा.
+
+पायरी २: फाईल Extract (अनझिप) करा
+- मोबाईलमध्ये 'Files' किंवा 'My Files' (Downloads) उघडा.
+- 'PDF_Maker_Pro_Mobile_App.zip' वर टॅप करा आणि 'Extract' (किंवा 'काढा') बटण दाबा.
+
+पायरी ३: अ‍ॅप इन्स्टॉल करा
+- Extract झालेल्या फोल्डरमधील 'PDF_Maker_Pro_Mobile_App.html' वर टॅप करा.
+- ते उघडण्यासाठी 'Chrome' (क्रोम) निवडा.
+- क्रोममध्ये उजव्या कोपऱ्यातील ३ ठिपक्यांवर (⋮) टॅप करा.
+- 'Install app' किंवा 'Add to Home screen' (होम स्क्रीनवर जोडा) निवडा.
+- झाले! तुमच्या फोनवर PDF Maker Pro अ‍ॅप इन्स्टॉल झाले आहे. ते कोणत्याही इंटरनेटशिवाय १००% ऑफलाइन चालेल!
+
+-------------------------------------------------------------
+
+[हिंदी - आसान चरण]
+चरण १: ZIP फाइल को मोबाइल पर भेजें
+- 'PDF_Maker_Pro_Mobile_App.zip' को WhatsApp, Gmail या USB के जरिए अपने फोन पर भेजें।
+
+चरण २: फाइल Extract (अनज़िप) करें
+- अपने फोन में 'Files' या 'My Files' खोलें।
+- 'PDF_Maker_Pro_Mobile_App.zip' पर टैप करें और 'Extract' दबाएं।
+
+चरण ३: ऐप इंस्टॉल करें
+- Extract किए गए फोल्डर में 'PDF_Maker_Pro_Mobile_App.html' पर टैप करें।
+- 'Chrome' ब्राउज़र चुनें।
+- क्रोम में ऊपर दाईं ओर ३ डॉट्स (⋮) पर टैप करें।
+- 'Install app' या 'Add to Home screen' चुनें।
+- संपन्न! ऐप आपके होम स्क्रीन पर इंस्टॉल हो गया है और १००% ऑफ़लाइन काम करेगा!
+=============================================================

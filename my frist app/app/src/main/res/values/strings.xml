@@ -1,0 +1,74 @@
+<resources>
+    <string name="app_name">PDF Maker Pro</string>
+    <string name="pro_badge">PRO</string>
+    <string name="app_tagline">Safe • Fast • 100% Offline</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_tools">Tools</string>
+    <string name="nav_scan">Scan</string>
+    <string name="nav_sign">Sign &amp; Edit</string>
+    <string name="nav_ai">AI Hub</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Home Actions -->
+    <string name="quick_actions">Essential Actions</string>
+    <string name="action_cam_scan">Cam Scan</string>
+    <string name="action_img_to_pdf">Img to PDF</string>
+    <string name="action_sign">E-Sign</string>
+    <string name="action_protect">Protect</string>
+    <string name="recent_docs">Recent Documents</string>
+    <string name="view_all_tools">View All (28+)</string>
+    <string name="file_manager">File Manager</string>
+
+    <!-- Scanner -->
+    <string name="scanner_title">Camera Document Scanner</string>
+    <string name="auto_edge_detected">Auto-Edge Detected (99%)</string>
+    <string name="capture_page">Capture Page</string>
+    <string name="filter_magic_color">Magic Color</string>
+    <string name="filter_bw">B &amp; W</string>
+    <string name="filter_grayscale">Grayscale</string>
+    <string name="filter_original">Original</string>
+    <string name="extract_ocr">Run OCR</string>
+    <string name="multi_page_batch">Multi-page Batch</string>
+
+    <!-- Tools Categories -->
+    <string name="cat_create">1. PDF Creation</string>
+    <string name="tool_text_to_pdf">Text to PDF</string>
+    <string name="tool_images_to_pdf">Photos to PDF</string>
+    <string name="tool_office_to_pdf">Word/Excel/PPT to PDF</string>
+    <string name="tool_web_to_pdf">Web Page to PDF</string>
+    <string name="tool_blank_pdf">Blank PDF Canvas</string>
+
+    <string name="cat_edit">2. PDF Editing</string>
+    <string name="tool_edit_text">Edit PDF Text</string>
+    <string name="tool_watermark">Add Watermark</string>
+    <string name="tool_page_numbers">Page Numbers</string>
+    <string name="tool_draw_stylus">Draw &amp; Finger Write</string>
+    <string name="tool_reorder_pages">Rotate &amp; Reorder</string>
+
+    <string name="cat_tools">3. PDF Tools &amp; Security</string>
+    <string name="tool_merge">Merge PDFs</string>
+    <string name="tool_split">Split Pages</string>
+    <string name="tool_compress">Compress Size</string>
+    <string name="tool_protect">Password Protect (AES-256)</string>
+    <string name="tool_unlock">Unlock Password</string>
+    <string name="tool_repair">Repair Damaged PDF</string>
+    <string name="tool_extract">Extract Text &amp; Images</string>
+
+    <string name="cat_ai">4. AI &amp; Smart Intelligence</string>
+    <string name="tool_ai_summary">AI PDF Summarizer</string>
+    <string name="tool_translate">Translate Document</string>
+    <string name="tool_tts">Read PDF Aloud</string>
+    <string name="tool_compare">Compare Two PDFs</string>
+
+    <!-- Dialogs & Buttons -->
+    <string name="btn_save">Save PDF</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_share">Share</string>
+    <string name="btn_compress_now">Compress Now</string>
+    <string name="btn_protect_now">Encrypt PDF</string>
+    <string name="enter_password">Enter AES-256 Password</string>
+    <string name="enter_watermark">Watermark Text (e.g. CONFIDENTIAL)</string>
+    <string name="lang_select">Language / भाषा</string>
+</resources>

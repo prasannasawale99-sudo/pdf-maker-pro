@@ -1,0 +1,74 @@
+<resources>
+    <string name="app_name">पीडीएफ मेकर प्रो</string>
+    <string name="pro_badge">प्रो</string>
+    <string name="app_tagline">सुरक्षित • वेगवान • १००% ऑफलाइन</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">मुख्य</string>
+    <string name="nav_tools">साधने</string>
+    <string name="nav_scan">स्कॅन</string>
+    <string name="nav_sign">स्वाक्षरी व संपादन</string>
+    <string name="nav_ai">एआय केंद्र</string>
+    <string name="nav_settings">सेटिंग्ज</string>
+
+    <!-- Home Actions -->
+    <string name="quick_actions">महत्त्वाची साधने</string>
+    <string name="action_cam_scan">कॅमेरा स्कॅन</string>
+    <string name="action_img_to_pdf">फोटो ते PDF</string>
+    <string name="action_sign">स्वाक्षरी</string>
+    <string name="action_protect">पासवर्ड</string>
+    <string name="recent_docs">अलीकडील फाइल्स</string>
+    <string name="view_all_tools">सर्व पहा (२८+)</string>
+    <string name="file_manager">फाइल मॅनेजर</string>
+
+    <!-- Scanner -->
+    <string name="scanner_title">कॅमेरा दस्तऐवज स्कॅनर</string>
+    <string name="auto_edge_detected">कडा स्वयंचलित ओळखल्या (९९%)</string>
+    <string name="capture_page">पान स्कॅन करा</string>
+    <string name="filter_magic_color">जादूई रंग</string>
+    <string name="filter_bw">काळा आणि पांढरा</string>
+    <string name="filter_grayscale">ग्रेस्केल</string>
+    <string name="filter_original">मूळ फोटो</string>
+    <string name="extract_ocr">मजकूर काढा (OCR)</string>
+    <string name="multi_page_batch">एकाधिक पाने</string>
+
+    <!-- Tools Categories -->
+    <string name="cat_create">१. PDF निर्मिती</string>
+    <string name="tool_text_to_pdf">मजकूर ते PDF</string>
+    <string name="tool_images_to_pdf">फोटो ते PDF</string>
+    <string name="tool_office_to_pdf">वर्ड/एक्सेल ते PDF</string>
+    <string name="tool_web_to_pdf">वेबपेज ते PDF</string>
+    <string name="tool_blank_pdf">कोरे PDF पान</string>
+
+    <string name="cat_edit">२. PDF संपादन</string>
+    <string name="tool_edit_text">PDF मजकूर बदला</string>
+    <string name="tool_watermark">वॉटरमार्क जोडा</string>
+    <string name="tool_page_numbers">पान क्रमांक</string>
+    <string name="tool_draw_stylus">पेन्सिलने रेखाटा</string>
+    <string name="tool_reorder_pages">पानांचा क्रम बदला</string>
+
+    <string name="cat_tools">३. PDF साधने आणि सुरक्षा</string>
+    <string name="tool_merge">PDF विलीन करा</string>
+    <string name="tool_split">पाने वेगळी करा</string>
+    <string name="tool_compress">आकार कमी करा</string>
+    <string name="tool_protect">पासवर्ड सुरक्षा (AES-256)</string>
+    <string name="tool_unlock">पासवर्ड काढा</string>
+    <string name="tool_repair">खराब PDF दुरुस्त करा</string>
+    <string name="tool_extract">फोटो व मजकूर काढा</string>
+
+    <string name="cat_ai">४. स्मार्ट एआय बुद्धिमत्ता</string>
+    <string name="tool_ai_summary">एआय PDF सारांश</string>
+    <string name="tool_translate">दस्तऐवज भाषांतर</string>
+    <string name="tool_tts">मोठ्याने वाचा (TTS)</string>
+    <string name="tool_compare">दोन PDF ची तुलना</string>
+
+    <!-- Dialogs & Buttons -->
+    <string name="btn_save">PDF जतन करा</string>
+    <string name="btn_cancel">रद्द करा</string>
+    <string name="btn_share">शेअर करा</string>
+    <string name="btn_compress_now">आकार कमी करा</string>
+    <string name="btn_protect_now">पासवर्ड सुरक्षित करा</string>
+    <string name="enter_password">AES-256 पासवर्ड टाका</string>
+    <string name="enter_watermark">वॉटरमार्क मजकूर (उदा. गोपनीय)</string>
+    <string name="lang_select">भाषा निवडा</string>
+</resources>

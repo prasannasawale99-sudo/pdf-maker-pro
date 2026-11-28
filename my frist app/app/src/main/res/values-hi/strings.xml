@@ -1,0 +1,74 @@
+<resources>
+    <string name="app_name">पीडीएफ मेकर प्रो</string>
+    <string name="pro_badge">प्रो</string>
+    <string name="app_tagline">सुरक्षित • तेज़ • १००% ऑफ़लाइन</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">होम</string>
+    <string name="nav_tools">उपकरण</string>
+    <string name="nav_scan">स्कैन</string>
+    <string name="nav_sign">हस्ताक्षर व संपादन</string>
+    <string name="nav_ai">एआई हब</string>
+    <string name="nav_settings">सेटिंग्स</string>
+
+    <!-- Home Actions -->
+    <string name="quick_actions">प्रमुख उपकरण</string>
+    <string name="action_cam_scan">कैमरा स्कैन</string>
+    <string name="action_img_to_pdf">फ़ोटो से PDF</string>
+    <string name="action_sign">हस्ताक्षर</string>
+    <string name="action_protect">पासवर्ड</string>
+    <string name="recent_docs">हाल की फाइलें</string>
+    <string name="view_all_tools">सभी देखें (२८+)</string>
+    <string name="file_manager">फ़ाइल प्रबंधक</string>
+
+    <!-- Scanner -->
+    <string name="scanner_title">कैमरा दस्तावेज़ स्कैनर</string>
+    <string name="auto_edge_detected">किनारे स्वतः पहचाने गए (९९%)</string>
+    <string name="capture_page">पेज स्कैन करें</string>
+    <string name="filter_magic_color">जादुई रंग</string>
+    <string name="filter_bw">ब्लैक एंड व्हाइट</string>
+    <string name="filter_grayscale">ग्रेस्केल</string>
+    <string name="filter_original">मूल फ़ोटो</string>
+    <string name="extract_ocr">टेक्स्ट निकालें (OCR)</string>
+    <string name="multi_page_batch">एकाधिक पेज</string>
+
+    <!-- Tools Categories -->
+    <string name="cat_create">१. पीडीएफ निर्माण</string>
+    <string name="tool_text_to_pdf">टेक्स्ट से PDF</string>
+    <string name="tool_images_to_pdf">फ़ोटो से PDF</string>
+    <string name="tool_office_to_pdf">वर्ड/एक्सेल से PDF</string>
+    <string name="tool_web_to_pdf">वेबपेज से PDF</string>
+    <string name="tool_blank_pdf">कोरा PDF पेज</string>
+
+    <string name="cat_edit">२. पीडीएफ संपादन</string>
+    <string name="tool_edit_text">PDF टेक्स्ट बदलें</string>
+    <string name="tool_watermark">वॉटरमार्क जोड़ें</string>
+    <string name="tool_page_numbers">पेज संख्या</string>
+    <string name="tool_draw_stylus">पेंसिल से लिखें</string>
+    <string name="tool_reorder_pages">पेज क्रम बदलें</string>
+
+    <string name="cat_tools">३. पीडीएफ उपकरण व सुरक्षा</string>
+    <string name="tool_merge">PDF मर्ज करें</string>
+    <string name="tool_split">पेज अलग करें</string>
+    <string name="tool_compress">साइज कंप्रेस करें</string>
+    <string name="tool_protect">पासवर्ड सुरक्षा (AES-256)</string>
+    <string name="tool_unlock">पासवर्ड हटाएं</string>
+    <string name="tool_repair">खराब PDF सुधारें</string>
+    <string name="tool_extract">फ़ोटो व टेक्स्ट निकालें</string>
+
+    <string name="cat_ai">४. स्मार्ट एआई बुद्धिमत्ता</string>
+    <string name="tool_ai_summary">एआई PDF सारांश</string>
+    <string name="tool_translate">दस्तावेज़ अनुवाद</string>
+    <string name="tool_tts">बोलकर पढ़ें (TTS)</string>
+    <string name="tool_compare">दो PDF की तुलना</string>
+
+    <!-- Dialogs & Buttons -->
+    <string name="btn_save">PDF सहेजें</string>
+    <string name="btn_cancel">रद्द करें</string>
+    <string name="btn_share">शेयर करें</string>
+    <string name="btn_compress_now">कंप्रेस करें</string>
+    <string name="btn_protect_now">सुरक्षित करें</string>
+    <string name="enter_password">AES-256 पासवर्ड दर्ज करें</string>
+    <string name="enter_watermark">वॉटरमार्क टेक्स्ट (उदा. गोपनीय)</string>
+    <string name="lang_select">भाषा चुनें</string>
+</resources>
