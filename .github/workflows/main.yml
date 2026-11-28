@@ -1,30 +1,56 @@
 name: Build Android APK
+
 on:
   push:
     branches: [ main, master ]
   pull_request:
     branches: [ main, master ]
   workflow_dispatch:
+
 jobs:
   build:
     runs-on: ubuntu-latest
+
     steps:
     - name: Checkout Code
       uses: actions/checkout@v4
+
     - name: Set up JDK 17
       uses: actions/setup-java@v4
       with:
         java-version: '17'
         distribution: 'temurin'
+
     - name: Setup Gradle 8.9
       uses: gradle/actions/setup-gradle@v4
       with:
         gradle-version: '8.9'
-    - name: Prepare Android Project
+
+    - name: Organize Project Files to Root
       run: |
-        pwd
+        echo "=== Current Directory Tree ==="
+        find . -maxdepth 3 -not -path '*/.*'
+        
+        # Locate the real 'app' directory
+        APP_PATH=$(find . -maxdepth 3 -type d -name "app" | head -n 1)
+        echo "Found app directory at: $APP_PATH"
+        
+        if [ -n "$APP_PATH" ]; then
+          PARENT=$(dirname "$APP_PATH")
+          echo "Parent folder is: $PARENT"
+          if [ "$PARENT" != "." ]; then
+            echo "Copying files from $PARENT to root..."
+            cp -rn "$PARENT"/* . || true
+          fi
+        fi
+        
+        echo "=== Files at Root ==="
         ls -la
+        
+        # Create local.properties
         echo "sdk.dir=$ANDROID_HOME" > local.properties
+        
+        # Create clean settings.gradle
         cat << 'EOF' > settings.gradle
         pluginManagement {
             repositories {
@@ -44,8 +70,10 @@ jobs:
         rootProject.name = "PDFMakerPro"
         include ':app'
         EOF
+
     - name: Build Debug APK
-      run: gradle assembleDebug --no-daemon --stacktrace
+      run: gradle :app:assembleDebug --stacktrace --no-daemon
+
     - name: Upload APK Artifact
       uses: actions/upload-artifact@v4
       with:
