@@ -140,7 +140,13 @@ jobs:
         EOF
         fi
 
-        # 4. Ensure settings.gradle is properly configured
+        # 4. Fix PdfSecurityManager preferAES -> setPreferAES(true)
+        find app/src/main/java -name "PdfSecurityManager.kt" -exec sed -i 's/preferAES = true/setPreferAES(true)/g' {} +
+
+        # 5. Fix PdfTools mergeDocuments(true) -> mergeDocuments(MemoryUsageSetting)
+        find app/src/main/java -name "PdfTools.kt" -exec sed -i 's/merger\.mergeDocuments(true)/merger.mergeDocuments(com.tom_roush.pdfbox.io.MemoryUsageSetting.setupMainMemoryOnly())/g' {} +
+
+        # 6. Ensure settings.gradle is properly configured
         cat << 'EOF' > settings.gradle
         pluginManagement {
             repositories {
